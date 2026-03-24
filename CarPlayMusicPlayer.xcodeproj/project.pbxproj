@@ -1,0 +1,640 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D60C30AB2F733B7F00230FF6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30AA2F733B7F00230FF6 /* AppDelegate.swift */; };
+		D60C30AD2F733B7F00230FF6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30AC2F733B7F00230FF6 /* SceneDelegate.swift */; };
+		D60C30AF2F733B7F00230FF6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30AE2F733B7F00230FF6 /* ViewController.swift */; };
+		D60C30B22F733B7F00230FF6 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D60C30B02F733B7F00230FF6 /* Main.storyboard */; };
+		D60C30B42F733B8100230FF6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D60C30B32F733B8100230FF6 /* Assets.xcassets */; };
+		D60C30B72F733B8100230FF6 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D60C30B52F733B8100230FF6 /* LaunchScreen.storyboard */; };
+		D60C30C22F733B8200230FF6 /* CarPlayMusicPlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30C12F733B8200230FF6 /* CarPlayMusicPlayerTests.swift */; };
+		D60C30CC2F733B8200230FF6 /* CarPlayMusicPlayerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30CB2F733B8200230FF6 /* CarPlayMusicPlayerUITests.swift */; };
+		D60C30CE2F733B8200230FF6 /* CarPlayMusicPlayerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30CD2F733B8200230FF6 /* CarPlayMusicPlayerUITestsLaunchTests.swift */; };
+		D60C30DB2F733BB600230FF6 /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30DA2F733BB600230FF6 /* CarPlaySceneDelegate.swift */; };
+		D60C30DE2F733BD200230FF6 /* CarPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D60C30DD2F733BD200230FF6 /* CarPlay.framework */; };
+		D60C30E02F733BF700230FF6 /* PlaybackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60C30DF2F733BF700230FF6 /* PlaybackManager.swift */; };
+		D60C30E32F73479C00230FF6 /* test.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D60C30E22F73479C00230FF6 /* test.mp3 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D60C30BE2F733B8200230FF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D60C309F2F733B7F00230FF6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D60C30A62F733B7F00230FF6;
+			remoteInfo = CarPlayMusicPlayer;
+		};
+		D60C30C82F733B8200230FF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D60C309F2F733B7F00230FF6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D60C30A62F733B7F00230FF6;
+			remoteInfo = CarPlayMusicPlayer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D60C30A72F733B7F00230FF6 /* CarPlayMusicPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CarPlayMusicPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D60C30AA2F733B7F00230FF6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D60C30AC2F733B7F00230FF6 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D60C30AE2F733B7F00230FF6 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D60C30B12F733B7F00230FF6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D60C30B32F733B8100230FF6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D60C30B62F733B8100230FF6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D60C30B82F733B8100230FF6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D60C30BD2F733B8200230FF6 /* CarPlayMusicPlayerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CarPlayMusicPlayerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D60C30C12F733B8200230FF6 /* CarPlayMusicPlayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayMusicPlayerTests.swift; sourceTree = "<group>"; };
+		D60C30C72F733B8200230FF6 /* CarPlayMusicPlayerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CarPlayMusicPlayerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D60C30CB2F733B8200230FF6 /* CarPlayMusicPlayerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayMusicPlayerUITests.swift; sourceTree = "<group>"; };
+		D60C30CD2F733B8200230FF6 /* CarPlayMusicPlayerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayMusicPlayerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		D60C30DA2F733BB600230FF6 /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
+		D60C30DD2F733BD200230FF6 /* CarPlay.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarPlay.framework; path = System/Library/Frameworks/CarPlay.framework; sourceTree = SDKROOT; };
+		D60C30DF2F733BF700230FF6 /* PlaybackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackManager.swift; sourceTree = "<group>"; };
+		D60C30E12F73427E00230FF6 /* CarPlayMusicPlayer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CarPlayMusicPlayer.entitlements; sourceTree = "<group>"; };
+		D60C30E22F73479C00230FF6 /* test.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = test.mp3; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D60C30A42F733B7F00230FF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D60C30DE2F733BD200230FF6 /* CarPlay.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60C30BA2F733B8200230FF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60C30C42F733B8200230FF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D60C309E2F733B7F00230FF6 = {
+			isa = PBXGroup;
+			children = (
+				D60C30A92F733B7F00230FF6 /* CarPlayMusicPlayer */,
+				D60C30C02F733B8200230FF6 /* CarPlayMusicPlayerTests */,
+				D60C30CA2F733B8200230FF6 /* CarPlayMusicPlayerUITests */,
+				D60C30A82F733B7F00230FF6 /* Products */,
+				D60C30DC2F733BD200230FF6 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D60C30A82F733B7F00230FF6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D60C30A72F733B7F00230FF6 /* CarPlayMusicPlayer.app */,
+				D60C30BD2F733B8200230FF6 /* CarPlayMusicPlayerTests.xctest */,
+				D60C30C72F733B8200230FF6 /* CarPlayMusicPlayerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D60C30A92F733B7F00230FF6 /* CarPlayMusicPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				D60C30E22F73479C00230FF6 /* test.mp3 */,
+				D60C30E12F73427E00230FF6 /* CarPlayMusicPlayer.entitlements */,
+				D60C30AA2F733B7F00230FF6 /* AppDelegate.swift */,
+				D60C30AC2F733B7F00230FF6 /* SceneDelegate.swift */,
+				D60C30AE2F733B7F00230FF6 /* ViewController.swift */,
+				D60C30B02F733B7F00230FF6 /* Main.storyboard */,
+				D60C30B32F733B8100230FF6 /* Assets.xcassets */,
+				D60C30B52F733B8100230FF6 /* LaunchScreen.storyboard */,
+				D60C30B82F733B8100230FF6 /* Info.plist */,
+				D60C30DA2F733BB600230FF6 /* CarPlaySceneDelegate.swift */,
+				D60C30DF2F733BF700230FF6 /* PlaybackManager.swift */,
+			);
+			path = CarPlayMusicPlayer;
+			sourceTree = "<group>";
+		};
+		D60C30C02F733B8200230FF6 /* CarPlayMusicPlayerTests */ = {
+			isa = PBXGroup;
+			children = (
+				D60C30C12F733B8200230FF6 /* CarPlayMusicPlayerTests.swift */,
+			);
+			path = CarPlayMusicPlayerTests;
+			sourceTree = "<group>";
+		};
+		D60C30CA2F733B8200230FF6 /* CarPlayMusicPlayerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D60C30CB2F733B8200230FF6 /* CarPlayMusicPlayerUITests.swift */,
+				D60C30CD2F733B8200230FF6 /* CarPlayMusicPlayerUITestsLaunchTests.swift */,
+			);
+			path = CarPlayMusicPlayerUITests;
+			sourceTree = "<group>";
+		};
+		D60C30DC2F733BD200230FF6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D60C30DD2F733BD200230FF6 /* CarPlay.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D60C30A62F733B7F00230FF6 /* CarPlayMusicPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D60C30D12F733B8200230FF6 /* Build configuration list for PBXNativeTarget "CarPlayMusicPlayer" */;
+			buildPhases = (
+				D60C30A32F733B7F00230FF6 /* Sources */,
+				D60C30A42F733B7F00230FF6 /* Frameworks */,
+				D60C30A52F733B7F00230FF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CarPlayMusicPlayer;
+			productName = CarPlayMusicPlayer;
+			productReference = D60C30A72F733B7F00230FF6 /* CarPlayMusicPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D60C30BC2F733B8200230FF6 /* CarPlayMusicPlayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D60C30D42F733B8200230FF6 /* Build configuration list for PBXNativeTarget "CarPlayMusicPlayerTests" */;
+			buildPhases = (
+				D60C30B92F733B8200230FF6 /* Sources */,
+				D60C30BA2F733B8200230FF6 /* Frameworks */,
+				D60C30BB2F733B8200230FF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D60C30BF2F733B8200230FF6 /* PBXTargetDependency */,
+			);
+			name = CarPlayMusicPlayerTests;
+			productName = CarPlayMusicPlayerTests;
+			productReference = D60C30BD2F733B8200230FF6 /* CarPlayMusicPlayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D60C30C62F733B8200230FF6 /* CarPlayMusicPlayerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D60C30D72F733B8200230FF6 /* Build configuration list for PBXNativeTarget "CarPlayMusicPlayerUITests" */;
+			buildPhases = (
+				D60C30C32F733B8200230FF6 /* Sources */,
+				D60C30C42F733B8200230FF6 /* Frameworks */,
+				D60C30C52F733B8200230FF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D60C30C92F733B8200230FF6 /* PBXTargetDependency */,
+			);
+			name = CarPlayMusicPlayerUITests;
+			productName = CarPlayMusicPlayerUITests;
+			productReference = D60C30C72F733B8200230FF6 /* CarPlayMusicPlayerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D60C309F2F733B7F00230FF6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1510;
+				LastUpgradeCheck = 1510;
+				TargetAttributes = {
+					D60C30A62F733B7F00230FF6 = {
+						CreatedOnToolsVersion = 15.1;
+					};
+					D60C30BC2F733B8200230FF6 = {
+						CreatedOnToolsVersion = 15.1;
+						TestTargetID = D60C30A62F733B7F00230FF6;
+					};
+					D60C30C62F733B8200230FF6 = {
+						CreatedOnToolsVersion = 15.1;
+						TestTargetID = D60C30A62F733B7F00230FF6;
+					};
+				};
+			};
+			buildConfigurationList = D60C30A22F733B7F00230FF6 /* Build configuration list for PBXProject "CarPlayMusicPlayer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D60C309E2F733B7F00230FF6;
+			productRefGroup = D60C30A82F733B7F00230FF6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D60C30A62F733B7F00230FF6 /* CarPlayMusicPlayer */,
+				D60C30BC2F733B8200230FF6 /* CarPlayMusicPlayerTests */,
+				D60C30C62F733B8200230FF6 /* CarPlayMusicPlayerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D60C30A52F733B7F00230FF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D60C30B72F733B8100230FF6 /* LaunchScreen.storyboard in Resources */,
+				D60C30B42F733B8100230FF6 /* Assets.xcassets in Resources */,
+				D60C30E32F73479C00230FF6 /* test.mp3 in Resources */,
+				D60C30B22F733B7F00230FF6 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60C30BB2F733B8200230FF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60C30C52F733B8200230FF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D60C30A32F733B7F00230FF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D60C30AF2F733B7F00230FF6 /* ViewController.swift in Sources */,
+				D60C30AB2F733B7F00230FF6 /* AppDelegate.swift in Sources */,
+				D60C30DB2F733BB600230FF6 /* CarPlaySceneDelegate.swift in Sources */,
+				D60C30AD2F733B7F00230FF6 /* SceneDelegate.swift in Sources */,
+				D60C30E02F733BF700230FF6 /* PlaybackManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60C30B92F733B8200230FF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D60C30C22F733B8200230FF6 /* CarPlayMusicPlayerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D60C30C32F733B8200230FF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D60C30CE2F733B8200230FF6 /* CarPlayMusicPlayerUITestsLaunchTests.swift in Sources */,
+				D60C30CC2F733B8200230FF6 /* CarPlayMusicPlayerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D60C30BF2F733B8200230FF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D60C30A62F733B7F00230FF6 /* CarPlayMusicPlayer */;
+			targetProxy = D60C30BE2F733B8200230FF6 /* PBXContainerItemProxy */;
+		};
+		D60C30C92F733B8200230FF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D60C30A62F733B7F00230FF6 /* CarPlayMusicPlayer */;
+			targetProxy = D60C30C82F733B8200230FF6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D60C30B02F733B7F00230FF6 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D60C30B12F733B7F00230FF6 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D60C30B52F733B8100230FF6 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D60C30B62F733B8100230FF6 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D60C30CF2F733B8200230FF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D60C30D02F733B8200230FF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D60C30D22F733B8200230FF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CarPlayMusicPlayer/CarPlayMusicPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CarPlayMusicPlayer/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iOS.CarPlayMusicPlayer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D60C30D32F733B8200230FF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CarPlayMusicPlayer/CarPlayMusicPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CarPlayMusicPlayer/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iOS.CarPlayMusicPlayer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D60C30D52F733B8200230FF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iOS.CarPlayMusicPlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CarPlayMusicPlayer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CarPlayMusicPlayer";
+			};
+			name = Debug;
+		};
+		D60C30D62F733B8200230FF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iOS.CarPlayMusicPlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CarPlayMusicPlayer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CarPlayMusicPlayer";
+			};
+			name = Release;
+		};
+		D60C30D82F733B8200230FF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iOS.CarPlayMusicPlayerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CarPlayMusicPlayer;
+			};
+			name = Debug;
+		};
+		D60C30D92F733B8200230FF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K6LJCT8RAA;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iOS.CarPlayMusicPlayerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CarPlayMusicPlayer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D60C30A22F733B7F00230FF6 /* Build configuration list for PBXProject "CarPlayMusicPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D60C30CF2F733B8200230FF6 /* Debug */,
+				D60C30D02F733B8200230FF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D60C30D12F733B8200230FF6 /* Build configuration list for PBXNativeTarget "CarPlayMusicPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D60C30D22F733B8200230FF6 /* Debug */,
+				D60C30D32F733B8200230FF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D60C30D42F733B8200230FF6 /* Build configuration list for PBXNativeTarget "CarPlayMusicPlayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D60C30D52F733B8200230FF6 /* Debug */,
+				D60C30D62F733B8200230FF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D60C30D72F733B8200230FF6 /* Build configuration list for PBXNativeTarget "CarPlayMusicPlayerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D60C30D82F733B8200230FF6 /* Debug */,
+				D60C30D92F733B8200230FF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D60C309F2F733B7F00230FF6 /* Project object */;
+}
